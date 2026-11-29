@@ -1,4 +1,4 @@
-# Hi, I'm Seda 👋
+Hi, I'm Seda 
 
 🎓 Mathematics graduate from Boğaziçi University
 💻 Software Engineering Master's Student
